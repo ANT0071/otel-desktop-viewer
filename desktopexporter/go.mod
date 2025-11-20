@@ -9,7 +9,7 @@ require (
 )
 
 require (
-	github.com/go-viper/mapstructure/v2 v2.2.1
+	github.com/go-viper/mapstructure/v2 v2.4.0
 	github.com/marcboeker/go-duckdb/v2 v2.3.0
 	github.com/rs/cors v1.11.1
 	github.com/stretchr/testify v1.10.0
